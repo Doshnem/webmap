@@ -1,0 +1,45 @@
+:root{
+  --my-background:rgb(237, 237, 253);
+  --color:blue;
+}
+
+#map{
+  height: 600px;
+}
+
+.heading{
+  /*margin-top: 0.1em;*/
+  justify-content: center;
+  display: flex;
+  justify-content: center;
+  font-family: tahoma;
+}
+
+span{
+  color: var(--color);
+
+}
+
+.footer{
+  margin-top: 1em;
+  padding: 1em;
+  background-color: var(--my-background);
+  border-radius: 1em;
+}
+
+.footer-content-1{
+  justify-content: center;
+}
+
+.footer-content-2{
+  justify-content: center;
+}
+
+h5{
+  font-style: italic;
+}
+
+ul{
+  list-style: none;
+  /*display: flex;*/
+}
